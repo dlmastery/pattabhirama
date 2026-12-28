@@ -144,3 +144,5 @@ html[data-lang=te] .btn.en,html[data-lang=en] .btn.te{display:none!important}
 #doc .bar{display:flex;gap:var(--s3);align-items:center;padding:var(--s2) var(--s3)}#doc .bar b{flex:1;min-width:0}#doc .bar a{color:var(--turmeric);font-weight:800;min-height:44px;display:inline-flex;align-items:center}#doc .bar button{color:#fff;font-size:1.5rem;min-width:44px;min-height:44px}
 #doc iframe{flex:1;width:100%;border:0;background:#fff}
 .doc img{max-width:100%!important;height:auto}
+
+.book .cov{display:block;width:100%;padding:0;cursor:pointer;transition:transform .2s}.book .cov:hover{transform:translateY(-6px)}.book .cov img{margin:0 auto}.book .more{margin-top:12px}.book .more a{display:inline-flex;align-items:center;min-height:44px}
