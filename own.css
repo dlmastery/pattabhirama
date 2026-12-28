@@ -146,3 +146,4 @@ html[data-lang=te] .btn.en,html[data-lang=en] .btn.te{display:none!important}
 .doc img{max-width:100%!important;height:auto}
 
 .book .cov{display:block;width:100%;padding:0;cursor:pointer;transition:transform .2s}.book .cov:hover{transform:translateY(-6px)}.book .cov img{margin:0 auto}.book .more{margin-top:12px}.book .more a{display:inline-flex;align-items:center;min-height:44px}
+.book .more{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:center;font-weight:700}
